@@ -13,7 +13,7 @@ Security researcher and bug bounty hunter (web application security), with an MS
 ## Background
 
 - Penetration tester and security specialist since 2019; active bug bounty hunter on HackerOne ([cyberazy](https://hackerone.com/cyberazy))
-- MSc, Computer Systems Architecture, University of Ardabil, Iran
+- MSc, Computer Systems Architecture
 - Certifications: CEH, CompTIA Security+, CCNA, MTCNA
 
 ## Projects
