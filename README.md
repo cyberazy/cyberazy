@@ -1,6 +1,6 @@
 # cyberazy
 
-Security researcher and bug bounty hunter (web application security), with an MSc in Computer Systems Architecture and about 12 years in IT. I am seeking a **funded Doctoral Researcher position in cybersecurity in Finland** and am open to collaboration.
+Security researcher and bug bounty hunter (web application security), with an MSc in Computer Systems Architecture and about 12 years in IT.
 
 ## Research interests
 
