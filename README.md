@@ -32,6 +32,12 @@ I updated the parser to keep the dependencies it can read from a `setup.py` file
 
 I added an example about a help-desk tool that queues a request to archive a ticket. The agent should report the action as pending until the system confirms the ticket was archived. [Merged commit](https://github.com/OWASP/www-project-ai-security-and-privacy-guide/commit/afecc29f453cc03dbc74f271ca4bce9857883f62)
 
+## Code reviews
+
+**[OWASP Cheat Sheet Series #3378](https://github.com/OWASP/CheatSheetSeries/pull/3378) · Software supply chain security**
+
+I [suggested a correction to the pip guidance](https://github.com/OWASP/CheatSheetSeries/pull/3378#pullrequestreview-6519522285) to distinguish hashes supplied by a package index from trusted hashes recorded locally. I ran all 72 tests, both linters and the link checker on the reviewed commit. All passed.
+
 ## Other upstream pull requests
 
 | Status | Pull request | Proposed change |
