@@ -1,20 +1,16 @@
-# cyberazy
+# Liam Bennett · cyberazy
 
-I’m a security researcher and bug bounty hunter with an MSc in Computer Systems Architecture and about 12 years in IT. I maintain [AppSec Research Library](https://github.com/cyberazy/appsec-research-library) and contribute to open-source software and security guidance.
+I’m a security researcher and penetration tester working on application security, software supply chains and AI agent oversight. I maintain [AppSec Research Library](https://cyberazy.github.io/appsec-research-library/) and contribute code and guidance to open source projects.
 
-## Project I maintain
+[HackerOne](https://hackerone.com/cyberazy) · [X](https://x.com/0_source) · [Merged contributions](https://github.com/search?q=author%3Acyberazy+is%3Apr+is%3Amerged+-user%3Acyberazy&type=pullrequests) · [Open pull requests](https://github.com/search?q=author%3Acyberazy+is%3Apr+is%3Aopen&type=pullrequests)
 
-**[AppSec Research Library](https://cyberazy.github.io/appsec-research-library/)** turns a collection of security articles, talks and write-ups into a searchable bibliography. One article can appear under several topics. The [first release](https://github.com/cyberazy/appsec-research-library/releases/tag/v1.0.0) preserves 737 entries across 35 categories and exports 716 distinct URLs for readers building a reference list.
+## Selected upstream work
 
-- **Data and site.** My [Python build](https://github.com/cyberazy/appsec-research-library/blob/main/scripts/catalog.py) validates CSV records, groups exact URL matches and generates BibTeX, JSON and yearly counts. The [browser interface](https://github.com/cyberazy/appsec-research-library/tree/main/site) supports title, author and year searches.
-- **Tests and releases.** I maintain [tests](https://github.com/cyberazy/appsec-research-library/blob/main/tests/test_catalog.py) for malformed records, duplicate URLs and export consistency. [GitHub Actions](https://github.com/cyberazy/appsec-research-library/blob/main/.github/workflows/library.yml) checks pull requests, deploys the site from main and runs a weekly link audit.
-- **Community.** I added [per-record corrections and reader feedback](https://github.com/cyberazy/appsec-research-library/commit/d73f01c646a4afc8e8c020e1204cabe97235b4c6). You can [try a Zotero import](https://github.com/cyberazy/appsec-research-library/issues/1) or [browse contribution opportunities](https://github.com/cyberazy/appsec-research-library/contribute).
-
-## Merged open source contributions
-
-**[git-pkgs/manifests #214](https://github.com/git-pkgs/manifests/pull/214) · Python dependency parsing**
-
-I updated the parser to keep the dependencies it can read from a `setup.py` file and report what it could not resolve. This lets callers distinguish a partial result from a complete inventory. [Upstream merge](https://github.com/git-pkgs/manifests/commit/ac3bdc0552ab4a676184f5b59177b55ac4224e6e)
+| Project | Role | What changed |
+| --- | --- | --- |
+| [git-pkgs/manifests #214](https://github.com/git-pkgs/manifests/pull/214) | Author · [merged](https://github.com/git-pkgs/manifests/commit/ac3bdc0552ab4a676184f5b59177b55ac4224e6e) | Updated the Go parser to retain dependencies it can read from `setup.py` and flag unresolved declarations. Callers can distinguish an empty list from an incomplete inventory without executing Python. |
+| [OWASP AI Security and Privacy Guide #344](https://github.com/OWASP/www-project-ai-security-and-privacy-guide/pull/344) | Author · [merged](https://github.com/OWASP/www-project-ai-security-and-privacy-guide/commit/afecc29f453cc03dbc74f271ca4bce9857883f62) | Added a ticket archival example showing why an agent should report a queued action as pending until the destination system confirms the change. |
+| [OWASP Cheat Sheet Series #3378](https://github.com/OWASP/CheatSheetSeries/pull/3378) | [Reviewer](https://github.com/OWASP/CheatSheetSeries/pull/3378#pullrequestreview-6519522285) | Suggested a correction to distinguish package index hashes from locally trusted hashes in pip guidance. All 72 tests, both linters and the link checker passed on the reviewed commit. |
 
 <details>
 <summary>My six commits in manifests #214</summary>
@@ -28,61 +24,24 @@ I updated the parser to keep the dependencies it can read from a `setup.py` file
 
 </details>
 
-**[OWASP AI Security and Privacy Guide #344](https://github.com/OWASP/www-project-ai-security-and-privacy-guide/pull/344) · Agent oversight**
+## [AppSec Research Library](https://github.com/cyberazy/appsec-research-library) · Maintainer
 
-I added an example about a help-desk tool that queues a request to archive a ticket. The agent should report the action as pending until the system confirms the ticket was archived. [Merged commit](https://github.com/OWASP/www-project-ai-security-and-privacy-guide/commit/afecc29f453cc03dbc74f271ca4bce9857883f62)
+I built a [searchable bibliography](https://cyberazy.github.io/appsec-research-library/) for readers who want to cite security research scattered across blogs, talks and write-ups. The [first release](https://github.com/cyberazy/appsec-research-library/releases/tag/v1.0.0) preserves 737 entries across 35 categories. Grouping identical URLs gives readers 716 distinct sources from 276 authors.
 
-## Code reviews
+- **Engineering.** My [Python build](https://github.com/cyberazy/appsec-research-library/blob/main/scripts/catalog.py) validates CSV records and generates BibTeX, JSON and yearly counts. [Tests](https://github.com/cyberazy/appsec-research-library/blob/main/tests/test_catalog.py) cover malformed records, duplicate URLs and export consistency. [GitHub Actions](https://github.com/cyberazy/appsec-research-library/blob/main/.github/workflows/library.yml) runs checks, publishes the site and audits links weekly.
+- **Contributor review.** I reviewed and merged changes from three contributors. [shi1720](https://github.com/cyberazy/appsec-research-library/pull/3) added a keyboard-accessible table of annual counts, [wuzhihua99](https://github.com/cyberazy/appsec-research-library/pull/10) added dark mode and [zimiDev](https://github.com/cyberazy/appsec-research-library/pull/9) restored keyboard focus after pagination.
+- **Accessibility testing.** I [checked pagination with Chrome and Windows Narrator](https://github.com/cyberazy/appsec-research-library/pull/9#issuecomment-8120132643). On the last page of filtered results, Narrator announced the range once and Tab moved to the first citation even when Next became disabled.
 
-**[OWASP Cheat Sheet Series #3378](https://github.com/OWASP/CheatSheetSeries/pull/3378) · Software supply chain security**
+[How citation corrections work](https://github.com/cyberazy/appsec-research-library/commit/d73f01c646a4afc8e8c020e1204cabe97235b4c6) · [Browse starter issues](https://github.com/cyberazy/appsec-research-library/contribute) · [Related blog index](https://github.com/cyberazy/Blog-post)
 
-I [suggested a correction to the pip guidance](https://github.com/OWASP/CheatSheetSeries/pull/3378#pullrequestreview-6519522285) to distinguish hashes supplied by a package index from trusted hashes recorded locally. I ran all 72 tests, both linters and the link checker on the reviewed commit. All passed.
+## Other proposed changes
 
-## Other upstream pull requests
+- [Inspect AI #7414](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7414) — Resolve package sandbox files relative to the task module while keeping caller overrides relative to the launch directory. [Linux and Docker test results](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7414#issuecomment-8082382877)
+- [AI Model Router #111](https://github.com/PicadoLabs/ai-model-router/pull/111) — Restrict workflow permissions, pin actions to commits and add scoped Ruff checks.
+- [CVE Schema #510](https://github.com/CVEProject/cve-schema/pull/510) — Add client compatibility and release coordination guidance to the change proposal template.
 
-| Status | Pull request | Proposed change |
-| --- | --- | --- |
-| Open | [Inspect AI #7414](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7414) | Find the sandbox configuration beside the task module when loading a registered task from an installed package. |
-| Open | [CVE Schema #510](https://github.com/CVEProject/cve-schema/pull/510) | Include coordination with affected client developers in the change proposal template. |
-| Open | [AI Model Router #111](https://github.com/PicadoLabs/ai-model-router/pull/111) | Limit workflow permissions, pin actions to commits and add a Ruff check. |
-| Closed without merge | [Inspect AI #7422](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7422) | Handle answers wrapped in Markdown or LaTeX in pattern-based scoring. |
+## Background and research
 
-[Live PR status on GitHub](https://github.com/search?q=author%3Acyberazy+is%3Apr&type=pullrequests)
+I’ve worked in IT for about 12 years, including penetration testing and security work since 2019. I hold an MSc in Computer Systems Architecture and CEH, CompTIA Security+, CCNA and MTCNA certifications.
 
-## Research interests
-
-- **Offensive and web application security**: how real-world vulnerabilities are found, classified and exploited
-- **LLM and AI-agent security**, and **AI-assisted vulnerability discovery**: building and evaluating agents that find bugs
-- **Software security testing**: fuzzing and black-box testing
-- **Network security**
-- **Vulnerability disclosure**: coordinated disclosure and the bug bounty ecosystem
-
-## Background
-
-- Penetration tester and security specialist since 2019. Active bug bounty hunter on HackerOne ([cyberazy](https://hackerone.com/cyberazy))
-- MSc, Computer Systems Architecture
-- Certifications: CEH, CompTIA Security+, CCNA, MTCNA
-
-## Other projects and reference forks
-
-- [Blog-post](https://github.com/cyberazy/Blog-post): curated reading list of bug bounty and web security blogs, researchers and write-ups (CC0)
-- [webhacklist](https://github.com/cyberazy/webhacklist): fork of an archive of the Top 10 Web Hacking Techniques nominees since 2006, kept as a reference
-- [gepa](https://github.com/cyberazy/gepa) and [trailmark](https://github.com/cyberazy/trailmark): forks of tools I use with AI agents (reflective prompt/code optimization and source-code graph analysis)
-
-In progress / planned (not yet published):
-
-- **Open recon toolkit**: a sanitized version of my recon automation, with tests and CI
-- **Technical report on lessons from real-world bug bounty findings**: an aggregated, anonymized analysis
-- **agent-vuln-bench**: a reproducible benchmark for LLM agents on vulnerability discovery, run only against local, intentionally vulnerable targets
-
-Private work (not public by design, since it relates to live programs): recon automation, a large library of security skills for AI agents, and notes on lessons learned from bug bounty reports.
-
-## Tools
-
-Web application testing, recon workflows, shell scripting, Claude Code, MCP-based security tooling, LLM agents for bug hunting, gepa, trailmark.
-
-## Contact
-
-- X: [@0_source](https://x.com/0_source)
-- HackerOne: [cyberazy](https://hackerone.com/cyberazy)
-- Interested in research collaboration or doctoral supervision enquiries? Please reach out via X or open an issue on one of my repositories.
+My research interests include web application security, AI agent evaluation, fuzzing, network security and coordinated disclosure. I welcome research collaborations and conversations about doctoral supervision. [Contact me on X](https://x.com/0_source) or open an issue for project feedback.
