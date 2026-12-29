@@ -1,4 +1,4 @@
-# Liam Bennett · cyberazy
+# Hossein Abbasisardari · cyberazy
 
 I’m a security researcher and penetration tester working on application security, software supply chains and AI agent oversight. I maintain [AppSec Research Library](https://cyberazy.github.io/appsec-research-library/) and contribute code and guidance to open source projects.
 
