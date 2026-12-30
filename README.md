@@ -8,6 +8,7 @@ I’m a security researcher and penetration tester working on application securi
 
 | Project | Role | What changed |
 | --- | --- | --- |
+| [AI Model Router #111](https://github.com/PicadoLabs/ai-model-router/pull/111) | Author · [merged](https://github.com/PicadoLabs/ai-model-router/commit/d415016f85346c3d0a5522563e5dc84fd29303a3) | Limited the GitHub Actions workflow token to read-only repository contents, pinned actions to commit SHAs and added targeted Ruff checks for the Python backend. |
 | [git-pkgs/vers #100](https://github.com/git-pkgs/vers/pull/100) | Author · [merged](https://github.com/git-pkgs/vers/commit/21b00614c7f588b643aac96763e3b1a50c113701) | Updated the npm parser to reject invalid endpoints before expanding hyphen ranges. Added 17 regression cases covering valid and malformed ranges. |
 | [git-pkgs/manifests #214](https://github.com/git-pkgs/manifests/pull/214) | Author · [merged](https://github.com/git-pkgs/manifests/commit/ac3bdc0552ab4a676184f5b59177b55ac4224e6e) | Updated the Go parser to retain dependencies it can read from `setup.py` and flag unresolved declarations. Callers can distinguish an empty list from an incomplete inventory without executing Python. |
 | [OWASP AI Security and Privacy Guide #344](https://github.com/OWASP/www-project-ai-security-and-privacy-guide/pull/344) | Author · [merged](https://github.com/OWASP/www-project-ai-security-and-privacy-guide/commit/afecc29f453cc03dbc74f271ca4bce9857883f62) | Added a ticket archival example showing why an agent should report a queued action as pending until the destination system confirms the change. |
@@ -46,7 +47,6 @@ I built a [searchable bibliography](https://cyberazy.github.io/appsec-research-l
 ## Other proposed changes
 
 - [Inspect AI #7414](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7414) — Resolve package sandbox files relative to the task module while keeping caller overrides relative to the launch directory. [Linux and Docker test results](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7414#issuecomment-8082382877)
-- [AI Model Router #111](https://github.com/PicadoLabs/ai-model-router/pull/111) — Restrict workflow permissions, pin actions to commits and add scoped Ruff checks.
 - [CVE Schema #510](https://github.com/CVEProject/cve-schema/pull/510) — Add client compatibility and release coordination guidance to the change proposal template.
 
 ## Background and research
